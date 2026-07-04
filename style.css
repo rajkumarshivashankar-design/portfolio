@@ -1,0 +1,35 @@
+
+body{ /*tells browser to remove default space that it gave */
+    margin:0;
+    padding:0;
+}
+nav{
+    display:flex;/*add all child elements of nav in a row*/
+    justify-content:space-between;
+    padding: 0 20px ;/*padding: top/bottom left/right;*/
+    align-items:center;
+    background-color:black;
+    color:white;
+    height:70px;/*fix navbar height*/
+    position:fixed;/* keep navbar fixed not change*/ 
+}   
+a{
+    color:white;
+    text-decoration:none;/*remove default lines*/
+    cursor:pointer;/*show if clickable*/
+}
+a:hover{
+    color:red;
+    font-size:20px;/*help increase font size while hover*/
+}
+h2{
+    cursor:pointer;
+    font-size:60px;
+    font-family:Arial,sans-serif;
+    margin:0;/*remove default margin*/
+}
+ul{
+    display:flex;/*add all child elements of ul in a row*/
+    list-style:none;/*remove bullets*/
+    gap:20px;/*adds gap between two lists*/
+}
