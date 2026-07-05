@@ -1,4 +1,4 @@
-
+/* nav bar*/
 body{ /*tells browser to remove default space that it gave */
     margin:0;
     padding:0;
@@ -24,7 +24,7 @@ a:hover{
 }
 h2{
     cursor:pointer;
-    font-size:60px;
+    
     font-family:Arial,sans-serif;
     margin:0;/*remove default margin*/
 }
@@ -32,4 +32,38 @@ ul{
     display:flex;/*add all child elements of ul in a row*/
     list-style:none;/*remove bullets*/
     gap:20px;/*adds gap between two lists*/
+}
+
+/* Hero section */
+.parent{
+    display:flex;
+    align-items:center;
+    padding:25px 20px;
+   justify-content: space-between;
+   width:100%;
+}
+.right img{
+    width:450px;
+    border-radius:50%;/*addd roundness to image*/
+}
+.left h1{
+    font-size:60px;
+    font-weight:bolder;/*make text bolder,lighter*/
+    margin-bottom:20px;
+}
+.left p{
+    max-width:400px;/*limit para from being on 1 line as its difficult to read*/
+    margin-bottom:40px;
+}
+.left button{
+  padding:20px 40px;/* height,widht */
+  margin-right:20px;
+  border:none;
+  border-radius:12px;
+}
+button:hover{
+    color:red;
+    background-color:blue;
+    font-size:12px;
+     transform: translateY(-2px);
 }
