@@ -107,3 +107,27 @@ p{
 .skill-card:hover{
     color:red;
 }
+
+/* Projects Section */
+
+.project-container{
+   
+    padding:25px 20px;
+    width:1200px;/* prevents content from strecting across entire screen*/
+    margin:0 auto; /* sets container horizontally*/
+}
+.project-grid{
+    display:flex;
+    flex-wrap:wrap;/* used to lets items move to the next line*/
+   gap:20px;
+}
+.project-card{
+   padding:25px 20px;
+   border:2px solid;
+   border-radius:15px;
+   background-color:rgba(0, 255, 136, 0.084);
+}
+
+.project-card:hover{
+    color:red;
+}
