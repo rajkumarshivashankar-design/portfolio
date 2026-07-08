@@ -12,10 +12,10 @@ nav{
     color:white;
     height:70px;/*fix navbar height*/
     position:fixed;/* keep navbar fixed not change*/ 
-    width:1200px;
+    width:100%;
 }   
 a{
-    color:white;
+    color:purple;
     text-decoration:none;/*remove default lines*/
     cursor:pointer;/*show if clickable*/
 }
@@ -45,10 +45,12 @@ ul{
     align-items:center;
     padding:25px 20px;
    justify-content: space-between;
+   margin-top:70px;/* as margin fixed it covers some text this gives space */
    width:100%;
 }
 .right img{
-    width:450px;
+    max-width:400px;
+    width:100%;
     border-radius:50%;/*addd roundness to image*/
 }
 .left h1{
@@ -69,7 +71,7 @@ ul{
 button:hover{
     color:red;
     background-color:blue;
-    font-size:12px;
+    
      transform: translateY(-2px);
 }
 
@@ -82,26 +84,28 @@ p{
 }
 .about h3:hover{
     background-color:red;
-    font-size:26px;
+    
 }
 
 /*  Skills section */
 .skills-container{
    
     padding:25px 20px;
-    width:1200px;/* prevents content from strecting across entire screen*/
+   max-width:1200px;/* prevents content from strecting across entire screen*/
     margin:0 auto; /* sets container horizontally*/
 }
 .skills-grid{
     display:flex;
     flex-wrap:wrap;/* used to lets items move to the next line*/
    gap:20px;
+   
 }
 .skill-card{
    padding:25px 20px;
    border:2px solid;
    border-radius:15px;
    background-color:rgba(0, 255, 136, 0.084);
+   flex:1 1 300px;/* grow if needed/shrink if needed/ aim about 300px per card*/
 }
 
 .skill-card:hover{
@@ -113,7 +117,7 @@ p{
 .project-container{
    
     padding:25px 20px;
-    width:1200px;/* prevents content from strecting across entire screen*/
+    max-width:1200px;/* prevents content from strecting across entire screen*/
     margin:0 auto; /* sets container horizontally*/
 }
 .project-grid{
@@ -126,8 +130,46 @@ p{
    border:2px solid;
    border-radius:15px;
    background-color:rgba(0, 255, 136, 0.084);
+   flex:1 1 300px;/* grow if needed/shrink if needed/ aim about 300px per card*/
 }
 
 .project-card:hover{
     color:red;
+}
+
+/* Contact Section */
+
+.contact-container{
+   
+    padding:25px 20px;
+    max-width:1200px;/* prevents content from strecting across entire screen*/
+    margin:0 auto; /* sets container horizontally*/
+}
+.contact-grid{
+    display:flex;
+    flex-wrap:wrap;/* used to lets items move to the next line*/
+   gap:20px;
+}
+.contact-card{
+   padding:25px 20px;
+   border:2px solid;
+   border-radius:15px;
+   background-color:rgba(0, 255, 136, 0.084);
+      flex:1 1 300px;/* grow if needed/shrink if needed/ aim about 300px per card*/
+}
+
+.contact-card:hover{
+    color:red;
+}
+
+/*Footer Section */
+.footer-container{
+    
+    padding:20px ;/*padding: top/bottom left/right;*/
+
+    background-color:black;
+    color:white;
+    text-align:center;/*it aligns text in center without flexbox */
+    
+    width:100%;
 }
