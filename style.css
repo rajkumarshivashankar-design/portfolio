@@ -12,6 +12,7 @@ nav{
     color:white;
     height:70px;/*fix navbar height*/
     position:fixed;/* keep navbar fixed not change*/ 
+    width:1200px;
 }   
 a{
     color:white;
@@ -28,13 +29,17 @@ h2{
     font-family:Arial,sans-serif;
     margin:0;/*remove default margin*/
 }
-ul{
-    display:flex;/*add all child elements of ul in a row*/
-    list-style:none;/*remove bullets*/
+.ul-nav{
+    display:flex;
+    list-style-type: none;/*remove bullets*/
     gap:20px;/*adds gap between two lists*/
 }
 
 /* Hero section */
+ul{
+    list-style-type: disc;
+    gap:20px;
+}
 .parent{
     display:flex;
     align-items:center;
@@ -52,7 +57,7 @@ ul{
     margin-bottom:20px;
 }
 .left p{
-    max-width:400px;/*limit para from being on 1 line as its difficult to read*/
+    max-width:1000px;/*limit para from being on 1 line as its difficult to read*/
     margin-bottom:40px;
 }
 .left button{
@@ -66,4 +71,39 @@ button:hover{
     background-color:blue;
     font-size:12px;
      transform: translateY(-2px);
+}
+
+/*  About Me section */
+p{
+    max-width:1000px;
+}
+.about{
+    padding:25px 20px;/* should match with navbar and hero section */
+}
+.about h3:hover{
+    background-color:red;
+    font-size:26px;
+}
+
+/*  Skills section */
+.skills-container{
+   
+    padding:25px 20px;
+    width:1200px;/* prevents content from strecting across entire screen*/
+    margin:0 auto; /* sets container horizontally*/
+}
+.skills-grid{
+    display:flex;
+    flex-wrap:wrap;/* used to lets items move to the next line*/
+   gap:20px;
+}
+.skill-card{
+   padding:25px 20px;
+   border:2px solid;
+   border-radius:15px;
+   background-color:rgba(0, 255, 136, 0.084);
+}
+
+.skill-card:hover{
+    color:red;
 }
